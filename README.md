@@ -66,6 +66,33 @@ Graph Augmentation
 
 ↓
 
+
+**what makes my project different from a normal RAG chatbot.**
+
+
+Git Repository
+      │
+      ▼
+Repository Crawler 
+      │
+      ▼
+Language Detector
+      │
+      ▼
+Tree-sitter AST Parser
+      │
+      ▼
+AST Chunker
+      │
+      ▼
+Embeddings
+      │
+      ▼
+Retriever
+      │
+      ▼
+LLM
+
 LLM
 
 ↓
