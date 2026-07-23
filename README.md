@@ -98,3 +98,6 @@ LLM
 ↓
 
 Final Answer
+
+
+**The AST Parser is where your system starts understanding code structure instead of treating code as plain text.**
