@@ -101,3 +101,13 @@ Final Answer
 
 
 **The AST Parser is where your system starts understanding code structure instead of treating code as plain text.**
+
+**✅ Crawler (Done)
+✅ Language Detector (Done)
+✅ AST Parser (Current version is good enough)
+➡️ AST Chunker (next)
+Embeddings
+Qdrant
+Retrieval
+Neo4j integration
+Agent orchestration**
