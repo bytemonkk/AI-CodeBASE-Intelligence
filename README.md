@@ -111,3 +111,6 @@ Qdrant
 Retrieval
 Neo4j integration
 Agent orchestration**
+
+
+**left with proper chunking and Then I'm done**
