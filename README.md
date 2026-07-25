@@ -114,3 +114,6 @@ Agent orchestration**
 
 
 **left with proper chunking and Then I'm done**
+
+
+**preprocessing of the data is the crucial thing of the project dobby..!**
